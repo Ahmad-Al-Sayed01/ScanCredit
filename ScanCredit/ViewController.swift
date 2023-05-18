@@ -34,7 +34,7 @@ class ViewController: UIViewController, CreditCardScannerDelegate, UITextFieldDe
     }
     
     func creditCardScannerText(_ text: String, image: UIImage) {
-        // print(text)
+        print(text)
         let separatedText = text.components(separatedBy: ",")
         //print("View Controller \n\(text)")
         if separatedText.count >= 3 {
