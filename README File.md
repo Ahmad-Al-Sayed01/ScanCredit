@@ -1,27 +1,48 @@
-#  ScanCredit
+# ScanCredit
 
- ScanCredit is an iOS app that allows users to scan credit cards using the device's camera. The app captures high-resolution images of the credit cards and extracts relevant information such as the card number, expiry date, and name.
+An open-source iOS project focused on credit card scanning using Swift.
 
- ## Usage
+## Overview
 
-    1. Launch the ScanCredit app on your iOS device.
-    2. Grant camera access permission when prompted.
-    3. Position the credit card within the camera viewfinder.
-    4. Ensure the card is well-lit and fully visible.
-    5. Tap the "Scan" button to capture the card image.
-    6. Wait for the app to process the image and extract card details.
-    7. The extracted card details will be displayed in the respective text fields.
-    8. If the card details are not recognized accurately, you can manually edit the text fields.
-    9. Tap the "Save" button to store the scanned card image and details for future reference.
+ScanCredit aims to simplify credit card scanning workflows in iOS applications and provide a useful starting point for developers building card recognition features.
 
+## Project Goals
 
- ## Requirements
+- Simplify credit card scanning integration.
+- Provide reusable Swift components.
+- Improve card recognition and validation.
+- Support modern iOS development practices.
+- Improve code quality, documentation, and test coverage.
 
-    - iOS 16.0 or later
-    - Camera access permission
-    
-    
- ## Dependencies
+## Getting Started
 
-    - Vision framework
-    - VisionKit framework
+Clone the repository:
+
+```bash
+git clone https://github.com/Ahmad-Al-Sayed01/ScanCredit.git
+```
+
+Open the project in Xcode and review the source code.
+
+## Roadmap
+
+- [ ] SwiftUI integration
+- [ ] Card number validation
+- [ ] Expiration date validation
+- [ ] Reusable Swift components
+- [ ] Swift Package Manager support
+- [ ] Unit tests
+- [ ] Improved documentation
+- [ ] Automated testing with GitHub Actions
+
+## Privacy and Security
+
+Never use real payment card information for development or testing. Avoid storing or logging sensitive card data.
+
+## Contributing
+
+Contributions, bug reports, feature suggestions, and documentation improvements are welcome.
+
+## License
+
+This project is available under the MIT License. See the LICENSE file for details.
